@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Homenet Media Solusi — Pengembangan Aplikasi &amp; Solusi Digital</title>
+  <meta name="description" content="Profil resmi CV Homenet Media Solusi. Pengembang aplikasi mobile, SaaS produktivitas, dan solusi perangkat lunak asal Indonesia.">
+  <meta name="theme-color" content="#0F172A">
+  <style>
+    :root {
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --navy: #0F172A;
+      --navy-soft: #1E293B;
+      --accent: #1D4ED8;
+      --accent-soft: #EFF6FF;
+      --text: #0F172A;
+      --muted: #475569;
+      --border: #E2E8F0;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background-color: var(--accent);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--navy);
+      text-decoration: none;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 55%, #1D4ED8 100%);
+      color: #FFFFFF;
+      padding: 76px 0 72px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #E2E8F0;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+      letter-spacing: 0.02em;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 4vw, 2.85rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      max-width: 720px;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      color: #CBD5E1;
+      font-size: 1.06rem;
+      max-width: 640px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 20px;
+      border-radius: 10px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      transition: opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      opacity: 0.92;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background-color: #FFFFFF;
+      color: var(--navy);
+    }
+
+    .btn-secondary {
+      background-color: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+
+    /* Sections */
+    section {
+      padding: 64px 0;
+    }
+
+    section.alt {
+      background-color: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      margin-bottom: 36px;
+      max-width: 680px;
+    }
+
+    .section-eyebrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.5rem, 2.8vw, 2rem);
+      letter-spacing: -0.02em;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    /* Product Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .card-tag {
+      display: inline-block;
+      align-self: flex-start;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+
+    .card-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    /* About / Info Grid */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .info-box {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .info-list {
+      list-style: none;
+    }
+
+    .info-list li {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.94rem;
+    }
+
+    .info-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .info-list li:first-child {
+      padding-top: 0;
+    }
+
+    .info-label {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .info-value {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .pillars {
+      display: grid;
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .pillar {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .pillar-dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.86rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .pillar strong {
+      display: block;
+      color: var(--navy);
+      font-size: 0.98rem;
+      margin-bottom: 2px;
+    }
+
+    .pillar span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--navy);
+      color: #CBD5E1;
+      padding: 40px 0 36px;
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-brand {
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      color: #CBD5E1;
+    }
+
+    .footer-links a:hover {
+      color: #FFFFFF;
+    }
+
+    .footer-note {
+      padding-top: 20px;
+      font-size: 0.82rem;
+      color: #94A3B8;
+      line-height: 1.6;
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 56px 0 52px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .nav-links {
+        gap: 14px;
+        font-size: 0.86rem;
+      }
+
+      .container {
+        padding: 0 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#beranda" class="brand">
+        <span class="brand-mark">HM</span>
+        <span>Homenet Media Solusi</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#produk">Produk</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <div class="container">
+        <span class="brand-badge hero-badge">CV Homenet Media Solusi &middot; Indonesia</span>
+        <h1>Membangun aplikasi mobile &amp; perangkat lunak yang praktis dan fokus pada privasi.</h1>
+        <p>Kami mengembangkan produk digital untuk edukasi, produktivitas bisnis, dan efisiensi operasional usaha kecil menengah di Indonesia.</p>
+        <div class="hero-actions">
+          <a href="#produk" class="btn btn-primary">Lihat Produk Kami</a>
+          <a href="mailto:homenet.media.solusi@gmail.com" class="btn btn-secondary">Hubungi Kami</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="produk">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Portofolio Produk</div>
+          <h2>Aplikasi &amp; layanan yang kami kembangkan</h2>
+          <p>Dirancang agar ringan, mudah digunakan sehari-hari, dan menjaga keamanan data pengguna.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-tag">Android &middot; Edukasi</span>
+            <h3>IELTS Master</h3>
+            <p>Aplikasi persiapan IELTS <em>offline-first</em> untuk latihan dan simulasi berwaktu pada modul Listening, Reading, Writing, dan Speaking tanpa iklan.</p>
+            <a class="card-link" href="https://iphietokka.github.io/ielts-master-privacy/" target="_blank" rel="noopener noreferrer">Kebijakan Privasi &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">SaaS &middot; Konstruksi</span>
+            <h3>Watorab</h3>
+            <p>Platform pencatatan dan kontrol biaya proyek konstruksi berbasis WhatsApp untuk membantu tim proyek dan staf lapangan memantau realisasi anggaran dengan rapi.</p>
+            <a class="card-link" href="https://watorab.online" target="_blank" rel="noopener noreferrer">Kunjungi watorab.online &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Web App &middot; Seller</span>
+            <h3>RekapToko</h3>
+            <p>Alat bantu rekapitulasi transaksi otomatis, audit profit, biaya marketplace, dan PPh 22 yang berjalan lokal di browser. Bukan layanan konsultasi pajak.</p>
+            <a class="card-link" href="https://rekaptoko.online" target="_blank" rel="noopener noreferrer">Kunjungi rekaptoko.online &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="alt">
+      <div class="container">
+        <div class="grid-2">
+          <div>
+            <div class="section-head" style="margin-bottom: 20px;">
+              <div class="section-eyebrow">Tentang Perusahaan</div>
+              <h2>Fokus pada solusi digital yang sederhana dan andal</h2>
+              <p>CV Homenet Media Solusi adalah badan usaha pengembang perangkat lunak independen di Indonesia yang membangun aplikasi mobile Android dan platform web SaaS.</p>
+            </div>
+            <div class="pillars">
+              <div class="pillar">
+                <span class="pillar-dot">1</span>
+                <div>
+                  <strong>Privasi &amp; Keamanan Data</strong>
+                  <span>Mengutamakan pemrosesan lokal di perangkat serta transparansi penuh dalam kebijakan privasi setiap produk.</span>
+                </div>
+              </div>
+              <div class="pillar">
+                <span class="pillar-dot">2</span>
+                <div>
+                  <strong>Cepat &amp; Mudah Digunakan</strong>
+                  <span>Antarmuka bersih tanpa gangguan iklan yang tidak relevan, sehingga pengguna dapat fokus pada tujuan utama.</span>
+                </div>
+              </div>
+              <div class="pillar">
+                <span class="pillar-dot">3</span>
+                <div>
+                  <strong>Dukungan Berkelanjutan</strong>
+                  <span>Pembaruan rutin dan kanal komunikasi langsung untuk masukan pengguna serta kebutuhan bisnis.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside id="kontak" class="info-box" aria-label="Informasi Legal dan Kontak">
+            <ul class="info-list">
+              <li>
+                <span class="info-label">Nama Legal Badan Usaha</span>
+                <span class="info-value">CV Homenet Media Solusi</span>
+              </li>
+              <li>
+                <span class="info-label">Bidang Usaha</span>
+                <span class="info-value">Pengembangan Perangkat Lunak &amp; Aplikasi Digital</span>
+              </li>
+              <li>
+                <span class="info-label">Lokasi</span>
+                <span class="info-value">Kota Baubau, Sulawesi Tenggara, Indonesia</span>
+              </li>
+              <li>
+                <span class="info-label">Domain Resmi</span>
+                <span class="info-value">homenet-media-solusi.com</span>
+              </li>
+              <li>
+                <span class="info-label">Email Resmi</span>
+                <span class="info-value"><a href="mailto:homenet.media.solusi@gmail.com">homenet.media.solusi@gmail.com</a></span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">CV Homenet Media Solusi</div>
+          <div>Pengembangan Aplikasi Mobile &amp; Solusi Perangkat Lunak</div>
+        </div>
+        <div class="footer-links">
+          <a href="#produk">Produk</a>
+          <a href="#tentang">Tentang</a>
+          <a href="https://iphietokka.github.io/ielts-master-privacy/" target="_blank" rel="noopener noreferrer">Privasi IELTS Master</a>
+          <a href="mailto:homenet.media.solusi@gmail.com">Kontak</a>
+        </div>
+      </div>
+      <div class="footer-note">
+        &copy; 2026 CV Homenet Media Solusi. Seluruh hak cipta dilindungi.<br>
+        IELTS Master adalah aplikasi latihan independen dan tidak berafiliasi dengan, disponsori oleh, atau didukung oleh British Council, IDP Education, maupun Cambridge University Press &amp; Assessment.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
