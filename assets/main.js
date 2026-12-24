@@ -32,7 +32,6 @@
 
   const filterButtons = Array.from(document.querySelectorAll("[data-filter]"));
   const productCards = Array.from(document.querySelectorAll("[data-category]"));
-  const productGroups = Array.from(document.querySelectorAll("[data-product-group]"));
   const filterStatus = document.getElementById("filter-status");
 
   if (filterButtons.length > 0 && productCards.length > 0) {
@@ -48,11 +47,6 @@
           status === filterKey;
         card.hidden = !matches;
         if (matches) visibleCount += 1;
-      });
-
-      productGroups.forEach((group) => {
-        const hasVisible = Boolean(group.querySelector("[data-category]:not([hidden])"));
-        group.hidden = !hasVisible;
       });
 
       filterButtons.forEach((btn) => {

@@ -25,10 +25,10 @@
 
   --status-success: #15803D;
   --status-success-soft: #F0FDF4;
-  --status-dev: #92400E;
-  --status-dev-dot: #D97706;
-  --status-dev-soft: #FFFBEB;
-  --status-dev-border: #FDE68A;
+  --status-dev: #C2410C;
+  --status-dev-dot: #EA580C;
+  --status-dev-soft: #FFF7ED;
+  --status-dev-border: #FDBA74;
   --focus-ring: #2563EB;
 
   /* Typography */
@@ -675,40 +675,7 @@ a:hover {
   opacity: 0.8;
 }
 
-/* Product Groups & Grid */
-.product-group + .product-group {
-  margin-top: var(--space-12);
-  padding-top: var(--space-10);
-  border-top: 1px solid var(--border-subtle);
-}
-
-.product-group[hidden] {
-  display: none;
-}
-
-.product-group-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: var(--space-2) var(--space-6);
-  margin-bottom: var(--space-6);
-}
-
-.product-group-title {
-  margin: 0;
-  font-size: 1.15rem;
-  font-weight: 700;
-  letter-spacing: -0.015em;
-  color: var(--text-primary);
-}
-
-.product-group-note {
-  margin: 0;
-  font-size: 0.9rem;
-  color: var(--text-muted);
-}
-
+/* Product Grid */
 .product-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -869,7 +836,11 @@ a:hover {
   align-items: center;
   gap: var(--space-2);
   min-height: 36px;
-  font-size: 0.875rem;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--status-dev-soft);
+  border: 1px solid var(--status-dev-border);
+  font-size: 0.85rem;
   font-weight: 600;
   color: var(--status-dev);
 }
