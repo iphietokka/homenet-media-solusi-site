@@ -3,573 +3,692 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CV Homenet Media Solusi — Pengembangan Aplikasi &amp; Solusi Digital</title>
-  <meta name="description" content="Profil resmi CV Homenet Media Solusi. Pengembang aplikasi mobile, SaaS produktivitas, dan solusi perangkat lunak asal Indonesia.">
-  <meta name="theme-color" content="#0F172A">
-  <style>
-    :root {
-      --bg: #F8FAFC;
-      --surface: #FFFFFF;
-      --navy: #0F172A;
-      --navy-soft: #1E293B;
-      --accent: #1D4ED8;
-      --accent-soft: #EFF6FF;
-      --text: #0F172A;
-      --muted: #475569;
-      --border: #E2E8F0;
-      --radius: 14px;
-    }
+  <title>CV Homenet Media Solusi — Aplikasi Mobile &amp; SaaS</title>
+  <meta name="description" content="CV Homenet Media Solusi: pengembang aplikasi Android offline-first &amp; SaaS Indonesia (IELTS Master, Cerdas Ceria, Watorab, RekapToko).">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="CV Homenet Media Solusi">
+  <meta name="theme-color" content="#0B1220">
+  <link rel="canonical" href="https://homenet-media-solusi.com/">
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+  <!-- Icons & Manifest -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 
-    html {
-      scroll-behavior: smooth;
-    }
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="CV Homenet Media Solusi">
+  <meta property="og:title" content="CV Homenet Media Solusi — Pengembang Aplikasi Mobile &amp; SaaS">
+  <meta property="og:description" content="Membangun aplikasi Android dan perangkat lunak SaaS yang praktis serta menghargai privasi: IELTS Master, Cerdas Ceria, Watorab, dan RekapToko.">
+  <meta property="og:url" content="https://homenet-media-solusi.com/">
+  <meta property="og:image" content="https://homenet-media-solusi.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CV Homenet Media Solusi — Aplikasi Mobile dan Perangkat Lunak Fokus Privasi">
 
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CV Homenet Media Solusi — Pengembang Aplikasi Mobile &amp; SaaS">
+  <meta name="twitter:description" content="Aplikasi mobile Android dan platform SaaS fokus privasi asal Indonesia: IELTS Master, Cerdas Ceria, Watorab, dan RekapToko.">
+  <meta name="twitter:image" content="https://homenet-media-solusi.com/assets/og-image.png">
 
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    a:hover {
-      text-decoration: underline;
-    }
+  <link rel="stylesheet" href="assets/styles.css">
 
-    .container {
-      width: 100%;
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    /* Header */
-    header {
-      background-color: var(--surface);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 20;
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 68px;
-      gap: 16px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 700;
-      font-size: 1rem;
-      color: var(--navy);
-      letter-spacing: -0.01em;
-    }
-
-    .brand-mark {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      background-color: var(--accent);
-      color: #FFFFFF;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.9rem;
-      font-weight: 800;
-      flex-shrink: 0;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-      font-size: 0.92rem;
-      font-weight: 500;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-    }
-
-    .nav-links a:hover {
-      color: var(--navy);
-      text-decoration: none;
-    }
-
-    /* Hero */
-    .hero {
-      background: linear-gradient(135deg, #0F172A 0%, #1E293B 55%, #1D4ED8 100%);
-      color: #FFFFFF;
-      padding: 76px 0 72px;
-    }
-
-    .hero-badge {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      color: #E2E8F0;
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 5px 12px;
-      border-radius: 999px;
-      margin-bottom: 20px;
-      letter-spacing: 0.02em;
-    }
-
-    .hero h1 {
-      font-size: clamp(1.9rem, 4vw, 2.85rem);
-      line-height: 1.18;
-      letter-spacing: -0.02em;
-      max-width: 720px;
-      margin-bottom: 18px;
-    }
-
-    .hero p {
-      color: #CBD5E1;
-      font-size: 1.06rem;
-      max-width: 640px;
-      margin-bottom: 28px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 11px 20px;
-      border-radius: 10px;
-      font-size: 0.94rem;
-      font-weight: 600;
-      transition: opacity 0.15s ease;
-    }
-
-    .btn:hover {
-      opacity: 0.92;
-      text-decoration: none;
-    }
-
-    .btn-primary {
-      background-color: #FFFFFF;
-      color: var(--navy);
-    }
-
-    .btn-secondary {
-      background-color: rgba(255, 255, 255, 0.12);
-      color: #FFFFFF;
-      border: 1px solid rgba(255, 255, 255, 0.28);
-    }
-
-    /* Sections */
-    section {
-      padding: 64px 0;
-    }
-
-    section.alt {
-      background-color: var(--surface);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .section-head {
-      margin-bottom: 36px;
-      max-width: 680px;
-    }
-
-    .section-eyebrow {
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-
-    .section-head h2 {
-      font-size: clamp(1.5rem, 2.8vw, 2rem);
-      letter-spacing: -0.02em;
-      color: var(--navy);
-      margin-bottom: 10px;
-    }
-
-    .section-head p {
-      color: var(--muted);
-      font-size: 1rem;
-    }
-
-    /* Product Cards */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    .card {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 26px;
-      display: flex;
-      flex-direction: column;
-      height: 100%;
-    }
-
-    .card-tag {
-      display: inline-block;
-      align-self: flex-start;
-      background-color: var(--accent-soft);
-      color: var(--accent);
-      font-size: 0.76rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 999px;
-      margin-bottom: 14px;
-    }
-
-    .card h3 {
-      font-size: 1.2rem;
-      color: var(--navy);
-      margin-bottom: 10px;
-      letter-spacing: -0.01em;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.94rem;
-      margin-bottom: 18px;
-      flex-grow: 1;
-    }
-
-    .card-link {
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--accent);
-    }
-
-    /* About / Info Grid */
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 28px;
-      align-items: start;
-    }
-
-    .info-box {
-      background-color: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 26px;
-    }
-
-    .info-list {
-      list-style: none;
-    }
-
-    .info-list li {
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border);
-      font-size: 0.94rem;
-    }
-
-    .info-list li:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .info-list li:first-child {
-      padding-top: 0;
-    }
-
-    .info-label {
-      display: block;
-      font-size: 0.76rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
-      margin-bottom: 2px;
-    }
-
-    .info-value {
-      color: var(--navy);
-      font-weight: 600;
-    }
-
-    .pillars {
-      display: grid;
-      gap: 16px;
-      margin-top: 12px;
-    }
-
-    .pillar {
-      display: flex;
-      gap: 14px;
-      align-items: flex-start;
-    }
-
-    .pillar-dot {
-      width: 28px;
-      height: 28px;
-      border-radius: 8px;
-      background-color: var(--accent-soft);
-      color: var(--accent);
-      font-weight: 700;
-      font-size: 0.86rem;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-
-    .pillar strong {
-      display: block;
-      color: var(--navy);
-      font-size: 0.98rem;
-      margin-bottom: 2px;
-    }
-
-    .pillar span {
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    /* Footer */
-    footer {
-      background-color: var(--navy);
-      color: #CBD5E1;
-      padding: 40px 0 36px;
-      font-size: 0.9rem;
-    }
-
-    .footer-inner {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 20px;
-      padding-bottom: 24px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .footer-brand {
-      color: #FFFFFF;
-      font-weight: 700;
-      font-size: 1rem;
-      margin-bottom: 6px;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-    }
-
-    .footer-links a {
-      color: #CBD5E1;
-    }
-
-    .footer-links a:hover {
-      color: #FFFFFF;
-    }
-
-    .footer-note {
-      padding-top: 20px;
-      font-size: 0.82rem;
-      color: #94A3B8;
-      line-height: 1.6;
-    }
-
-    /* Responsive */
-    @media (max-width: 860px) {
-      .grid-3 {
-        grid-template-columns: 1fr;
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://homenet-media-solusi.com/#organization",
+        "name": "CV Homenet Media Solusi",
+        "url": "https://homenet-media-solusi.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://homenet-media-solusi.com/assets/icon-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "email": "homenet.media.solusi@gmail.com",
+        "description": "Badan usaha pengembang perangkat lunak independen di Indonesia yang membangun aplikasi mobile Android dan platform web SaaS berorientasi privasi.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kota Baubau",
+          "addressRegion": "Sulawesi Tenggara",
+          "addressCountry": "ID"
+        },
+        "areaServed": "ID",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "homenet.media.solusi@gmail.com",
+          "availableLanguage": ["Indonesian", "English"]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://homenet-media-solusi.com/#website",
+        "url": "https://homenet-media-solusi.com/",
+        "name": "CV Homenet Media Solusi",
+        "inLanguage": "id-ID",
+        "publisher": {
+          "@id": "https://homenet-media-solusi.com/#organization"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://homenet-media-solusi.com/#products",
+        "name": "Portofolio Produk CV Homenet Media Solusi",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "IELTS Master",
+              "operatingSystem": "Android",
+              "applicationCategory": "EducationalApplication",
+              "description": "Aplikasi persiapan IELTS offline-first untuk latihan dan simulasi berwaktu pada modul Listening, Reading, Writing, dan Speaking tanpa iklan.",
+              "url": "https://iphietokka.github.io/ielts-master-privacy/",
+              "author": { "@id": "https://homenet-media-solusi.com/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Cerdas Ceria",
+              "operatingSystem": "Android",
+              "applicationCategory": "EducationalApplication",
+              "description": "Game edukasi anak usia 2–8 tahun yang berjalan 100% offline, gratis, tanpa iklan, tanpa pembelian dalam aplikasi, dan tanpa pengumpulan data pribadi.",
+              "url": "https://homenet-media-solusi.com/privacy-cerdas-ceria.html",
+              "author": { "@id": "https://homenet-media-solusi.com/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "WebApplication",
+              "name": "Watorab",
+              "operatingSystem": "Web, WhatsApp",
+              "applicationCategory": "BusinessApplication",
+              "description": "Platform pencatatan dan kontrol biaya proyek konstruksi berbasis WhatsApp untuk tim proyek dan staf lapangan.",
+              "url": "https://watorab.online",
+              "author": { "@id": "https://homenet-media-solusi.com/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "WebApplication",
+              "name": "RekapToko",
+              "operatingSystem": "Web Browser",
+              "applicationCategory": "FinanceApplication",
+              "description": "Alat bantu rekapitulasi transaksi otomatis, audit profit, biaya marketplace, dan PPh 22 yang berjalan lokal di browser.",
+              "url": "https://rekaptoko.online",
+              "author": { "@id": "https://homenet-media-solusi.com/#organization" }
+            }
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://homenet-media-solusi.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Apakah aplikasi buatan CV Homenet Media Solusi mengumpulkan data pribadi pengguna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kami mengutamakan arsitektur pemrosesan lokal dan offline-first. Produk seperti IELTS Master, Cerdas Ceria, dan RekapToko memproses data langsung di perangkat atau browser pengguna, dengan kebijakan privasi yang dipublikasikan secara terbuka."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Produk apa saja yang dikembangkan oleh CV Homenet Media Solusi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Saat ini kami mengembangkan empat produk utama: IELTS Master dan Cerdas Ceria untuk platform Android, serta Watorab dan RekapToko untuk kebutuhan produktivitas bisnis dan seller berbasis web."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apakah IELTS Master berafiliasi dengan penyelenggara resmi tes IELTS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tidak. IELTS Master adalah aplikasi latihan independen dan tidak berafiliasi dengan, disponsori oleh, atau didukung oleh British Council, IDP Education, maupun Cambridge University Press & Assessment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apakah RekapToko merupakan layanan konsultasi pajak resmi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bukan. RekapToko adalah alat bantu perhitungan dan rekapitulasi transaksi marketplace lokal di browser untuk membantu seller mengaudit profit dan estimasi PPh 22, bukan layanan konsultan pajak."
+            }
+          }
+        ]
       }
-
-      .grid-2 {
-        grid-template-columns: 1fr;
-      }
-
-      .hero {
-        padding: 56px 0 52px;
-      }
-    }
-
-    @media (max-width: 560px) {
-      .nav-links {
-        gap: 14px;
-        font-size: 0.86rem;
-      }
-
-      .container {
-        padding: 0 18px;
-      }
-    }
-  </style>
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a href="#beranda" class="brand">
-        <span class="brand-mark">HM</span>
-        <span>Homenet Media Solusi</span>
+  <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" aria-label="Beranda CV Homenet Media Solusi">
+        <svg class="brand-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#0F172A"/>
+          <rect x="3" y="3" width="58" height="58" rx="11" fill="none" stroke="#2563EB" stroke-width="2" stroke-opacity="0.55"/>
+          <path d="M15 19h5.5v10.5h9V19H35v26h-5.5V34.5h-9V45H15V19z" fill="#FFFFFF"/>
+          <path d="M39.5 19H49v26h-5.2V26.8L39.5 34V19z" fill="#60A5FA"/>
+          <rect x="39.5" y="39.5" width="5.2" height="5.5" rx="1" fill="#2563EB"/>
+        </svg>
+        <span class="brand-text">
+          <span>Homenet Media Solusi</span>
+          <span class="brand-sub">CV &middot; Software Studio</span>
+        </span>
       </a>
-      <nav class="nav-links" aria-label="Navigasi utama">
+
+      <nav class="nav-desktop" aria-label="Navigasi utama">
         <a href="#produk">Produk</a>
         <a href="#tentang">Tentang</a>
-        <a href="#kontak">Kontak</a>
+        <a href="#faq">FAQ</a>
+        <a href="#kontak" class="nav-cta">Hubungi Kami</a>
       </nav>
+
+      <button
+        type="button"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Buka menu navigasi"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+      </button>
     </div>
+
+    <nav id="mobile-nav" class="nav-mobile" aria-label="Navigasi seluler">
+      <div class="nav-mobile-list">
+        <a href="#produk">Portofolio Produk</a>
+        <a href="#tentang">Tentang Perusahaan</a>
+        <a href="#faq">Pertanyaan Umum</a>
+        <a href="#kontak" class="nav-mobile-cta">Hubungi Kami</a>
+      </div>
+    </nav>
   </header>
 
-  <main>
+  <main id="main-content">
+    <!-- Hero -->
     <section id="beranda" class="hero">
-      <div class="container">
-        <span class="brand-badge hero-badge">CV Homenet Media Solusi &middot; Indonesia</span>
-        <h1>Membangun aplikasi mobile &amp; perangkat lunak yang praktis dan fokus pada privasi.</h1>
-        <p>Kami mengembangkan produk digital untuk edukasi, produktivitas bisnis, dan efisiensi operasional usaha kecil menengah di Indonesia.</p>
-        <div class="hero-actions">
-          <a href="#produk" class="btn btn-primary">Lihat Produk Kami</a>
-          <a href="mailto:homenet.media.solusi@gmail.com" class="btn btn-secondary">Hubungi Kami</a>
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow">
+            <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+            <span>CV Homenet Media Solusi &middot; Baubau, Indonesia</span>
+          </p>
+          <h1>Aplikasi mobile &amp; perangkat lunak yang praktis dan fokus pada privasi.</h1>
+          <p class="hero-lead">
+            Kami merancang produk digital untuk edukasi, kontrol biaya proyek, dan efisiensi operasional usaha kecil menengah di Indonesia&mdash;ringan, tanpa iklan mengganggu, dan memprioritaskan pemrosesan lokal.
+          </p>
+          <div class="hero-actions">
+            <a href="#produk" class="btn btn-primary">
+              <span>Lihat Portofolio Produk</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a href="mailto:homenet.media.solusi@gmail.com" class="btn btn-secondary">Hubungi via Email</a>
+          </div>
+          <ul class="hero-facts" aria-label="Ringkasan keunggulan studio">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              <span>Privasi sejak desain</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span class="tabular-nums">4 produk aktif (Android &amp; Web)</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <span>Dukungan langsung</span>
+            </li>
+          </ul>
         </div>
+
+        <aside class="ledger-panel" aria-label="Indeks cepat produk">
+          <div class="ledger-head">
+            <span class="ledger-title">Indeks Produk Aktif</span>
+            <span class="ledger-count tabular-nums">04 / 2026</span>
+          </div>
+          <ol class="ledger-list">
+            <li class="ledger-item">
+              <a href="#produk-ielts-master" class="ledger-link" data-jump-product>
+                <span class="ledger-num tabular-nums">01</span>
+                <span>
+                  <span class="ledger-name">IELTS Master</span>
+                  <span class="ledger-meta">Android &middot; Persiapan IELTS Offline-First</span>
+                </span>
+                <svg class="ledger-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </a>
+            </li>
+            <li class="ledger-item">
+              <a href="#produk-cerdas-ceria" class="ledger-link" data-jump-product>
+                <span class="ledger-num tabular-nums">02</span>
+                <span>
+                  <span class="ledger-name">Cerdas Ceria</span>
+                  <span class="ledger-meta">Android &middot; Edukasi Anak 2&ndash;8 Tahun</span>
+                </span>
+                <svg class="ledger-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </a>
+            </li>
+            <li class="ledger-item">
+              <a href="#produk-watorab" class="ledger-link" data-jump-product>
+                <span class="ledger-num tabular-nums">03</span>
+                <span>
+                  <span class="ledger-name">Watorab</span>
+                  <span class="ledger-meta">SaaS &middot; Kontrol Biaya Konstruksi</span>
+                </span>
+                <svg class="ledger-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </a>
+            </li>
+            <li class="ledger-item">
+              <a href="#produk-rekaptoko" class="ledger-link" data-jump-product>
+                <span class="ledger-num tabular-nums">04</span>
+                <span>
+                  <span class="ledger-name">RekapToko</span>
+                  <span class="ledger-meta">Web App &middot; Audit Profit &amp; PPh 22 Seller</span>
+                </span>
+                <svg class="ledger-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </a>
+            </li>
+          </ol>
+        </aside>
       </div>
     </section>
 
-    <section id="produk">
+    <!-- Portofolio Produk -->
+    <section id="produk" class="section" aria-labelledby="produk-heading">
       <div class="container">
-        <div class="section-head">
-          <div class="section-eyebrow">Portofolio Produk</div>
-          <h2>Aplikasi &amp; layanan yang kami kembangkan</h2>
-          <p>Dirancang agar ringan, mudah digunakan sehari-hari, dan menjaga keamanan data pengguna.</p>
-        </div>
-
-        <div class="grid-3">
-          <article class="card">
-            <span class="card-tag">Android &middot; Edukasi</span>
-            <h3>IELTS Master</h3>
-            <p>Aplikasi persiapan IELTS <em>offline-first</em> untuk latihan dan simulasi berwaktu pada modul Listening, Reading, Writing, dan Speaking tanpa iklan.</p>
-            <a class="card-link" href="https://iphietokka.github.io/ielts-master-privacy/" target="_blank" rel="noopener noreferrer">Kebijakan Privasi &rarr;</a>
-          </article>
-
-          <article class="card">
-            <span class="card-tag">SaaS &middot; Konstruksi</span>
-            <h3>Watorab</h3>
-            <p>Platform pencatatan dan kontrol biaya proyek konstruksi berbasis WhatsApp untuk membantu tim proyek dan staf lapangan memantau realisasi anggaran dengan rapi.</p>
-            <a class="card-link" href="https://watorab.online" target="_blank" rel="noopener noreferrer">Kunjungi watorab.online &rarr;</a>
-          </article>
-
-          <article class="card">
-            <span class="card-tag">Web App &middot; Seller</span>
-            <h3>RekapToko</h3>
-            <p>Alat bantu rekapitulasi transaksi otomatis, audit profit, biaya marketplace, dan PPh 22 yang berjalan lokal di browser. Bukan layanan konsultasi pajak.</p>
-            <a class="card-link" href="https://rekaptoko.online" target="_blank" rel="noopener noreferrer">Kunjungi rekaptoko.online &rarr;</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="tentang" class="alt">
-      <div class="container">
-        <div class="grid-2">
-          <div>
-            <div class="section-head" style="margin-bottom: 20px;">
-              <div class="section-eyebrow">Tentang Perusahaan</div>
-              <h2>Fokus pada solusi digital yang sederhana dan andal</h2>
-              <p>CV Homenet Media Solusi adalah badan usaha pengembang perangkat lunak independen di Indonesia yang membangun aplikasi mobile Android dan platform web SaaS.</p>
-            </div>
-            <div class="pillars">
-              <div class="pillar">
-                <span class="pillar-dot">1</span>
-                <div>
-                  <strong>Privasi &amp; Keamanan Data</strong>
-                  <span>Mengutamakan pemrosesan lokal di perangkat serta transparansi penuh dalam kebijakan privasi setiap produk.</span>
-                </div>
-              </div>
-              <div class="pillar">
-                <span class="pillar-dot">2</span>
-                <div>
-                  <strong>Cepat &amp; Mudah Digunakan</strong>
-                  <span>Antarmuka bersih tanpa gangguan iklan yang tidak relevan, sehingga pengguna dapat fokus pada tujuan utama.</span>
-                </div>
-              </div>
-              <div class="pillar">
-                <span class="pillar-dot">3</span>
-                <div>
-                  <strong>Dukungan Berkelanjutan</strong>
-                  <span>Pembaruan rutin dan kanal komunikasi langsung untuk masukan pengguna serta kebutuhan bisnis.</span>
-                </div>
-              </div>
-            </div>
+        <div class="section-head-row">
+          <div class="section-head">
+            <p class="section-eyebrow">Portofolio Produk</p>
+            <h2 id="produk-heading" class="section-title">Aplikasi &amp; layanan yang kami kembangkan</h2>
+            <p class="section-desc">Setiap produk dirancang untuk menyelesaikan masalah nyata secara ringkas, cepat diakses, dan transparan terhadap data pengguna.</p>
           </div>
 
-          <aside id="kontak" class="info-box" aria-label="Informasi Legal dan Kontak">
-            <ul class="info-list">
-              <li>
-                <span class="info-label">Nama Legal Badan Usaha</span>
-                <span class="info-value">CV Homenet Media Solusi</span>
-              </li>
-              <li>
-                <span class="info-label">Bidang Usaha</span>
-                <span class="info-value">Pengembangan Perangkat Lunak &amp; Aplikasi Digital</span>
-              </li>
-              <li>
-                <span class="info-label">Lokasi</span>
-                <span class="info-value">Kota Baubau, Sulawesi Tenggara, Indonesia</span>
-              </li>
-              <li>
-                <span class="info-label">Domain Resmi</span>
-                <span class="info-value">homenet-media-solusi.com</span>
-              </li>
-              <li>
-                <span class="info-label">Email Resmi</span>
-                <span class="info-value"><a href="mailto:homenet.media.solusi@gmail.com">homenet.media.solusi@gmail.com</a></span>
-              </li>
+          <div class="filter-bar" role="group" aria-label="Filter kategori produk">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">
+              <span>Semua</span>
+              <span class="filter-count tabular-nums">4</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="android" aria-pressed="false">
+              <span>Android</span>
+              <span class="filter-count tabular-nums">2</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="web-saas" aria-pressed="false">
+              <span>Web &amp; SaaS</span>
+              <span class="filter-count tabular-nums">2</span>
+            </button>
+          </div>
+        </div>
+
+        <p id="filter-status" class="sr-only" aria-live="polite"></p>
+
+        <div class="product-grid">
+          <article id="produk-ielts-master" class="product-card" data-category="android">
+            <div class="product-top">
+              <span class="product-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                </svg>
+              </span>
+              <span class="product-tag">Android &middot; Edukasi</span>
+            </div>
+            <h3>IELTS Master</h3>
+            <p>
+              Aplikasi persiapan IELTS <em>offline-first</em> untuk latihan terstruktur dan simulasi berwaktu pada modul Listening, Reading, Writing, dan Speaking tanpa gangguan iklan.
+            </p>
+            <ul class="product-specs" aria-label="Fitur utama IELTS Master">
+              <li>Offline-first</li>
+              <li>4 modul ujian lengkap</li>
+              <li>Tanpa iklan</li>
             </ul>
-          </aside>
+            <div class="product-actions">
+              <a class="product-link" href="https://iphietokka.github.io/ielts-master-privacy/" target="_blank" rel="noopener noreferrer">
+                <span>Kebijakan Privasi</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article id="produk-cerdas-ceria" class="product-card" data-category="android">
+            <div class="product-top">
+              <span class="product-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+              </span>
+              <span class="product-tag">Android &middot; Edukasi Anak</span>
+            </div>
+            <h3>Cerdas Ceria</h3>
+            <p>
+              Game edukasi aman untuk anak usia 2&ndash;8 tahun yang berjalan 100% offline. Gratis tanpa iklan, tanpa pembelian dalam aplikasi, dan dilengkapi Zona Orang Tua.
+            </p>
+            <ul class="product-specs" aria-label="Fitur utama Cerdas Ceria">
+              <li>100% offline</li>
+              <li>Tanpa pelacak &amp; iklan</li>
+              <li>Zona Orang Tua</li>
+            </ul>
+            <div class="product-actions">
+              <a class="product-link" href="privacy-cerdas-ceria.html">
+                <span>Baca Kebijakan Privasi</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                  <polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article id="produk-watorab" class="product-card" data-category="web-saas">
+            <div class="product-top">
+              <span class="product-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 20h20"/>
+                  <path d="M5 20V8l7-5 7 5v12"/>
+                  <path d="M9 20v-6h6v6"/>
+                </svg>
+              </span>
+              <span class="product-tag">SaaS &middot; Konstruksi</span>
+            </div>
+            <h3>Watorab</h3>
+            <p>
+              Platform pencatatan dan kontrol biaya proyek konstruksi berbasis WhatsApp untuk membantu tim proyek dan staf lapangan memantau realisasi anggaran secara rapi.
+            </p>
+            <ul class="product-specs" aria-label="Fitur utama Watorab">
+              <li>Berbasis WhatsApp</li>
+              <li>Pantau realisasi RAB</li>
+              <li>Untuk tim lapangan</li>
+            </ul>
+            <div class="product-actions">
+              <a class="product-link" href="https://watorab.online" target="_blank" rel="noopener noreferrer">
+                <span>Kunjungi watorab.online</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article id="produk-rekaptoko" class="product-card" data-category="web-saas">
+            <div class="product-top">
+              <span class="product-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"/>
+                  <line x1="12" y1="20" x2="12" y2="4"/>
+                  <line x1="6" y1="20" x2="6" y2="14"/>
+                </svg>
+              </span>
+              <span class="product-tag">Web App &middot; Seller</span>
+            </div>
+            <h3>RekapToko</h3>
+            <p>
+              Alat bantu rekapitulasi transaksi otomatis, audit profit, biaya marketplace, dan estimasi PPh 22 yang berjalan lokal di browser. Bukan layanan konsultasi pajak.
+            </p>
+            <ul class="product-specs" aria-label="Fitur utama RekapToko">
+              <li>Pemrosesan lokal browser</li>
+              <li>Audit profit &amp; biaya</li>
+              <li>Estimasi PPh 22</li>
+            </ul>
+            <div class="product-actions">
+              <a class="product-link" href="https://rekaptoko.online" target="_blank" rel="noopener noreferrer">
+                <span>Kunjungi rekaptoko.online</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang & Prinsip -->
+    <section id="tentang" class="section section-surface" aria-labelledby="tentang-heading">
+      <div class="container about-grid">
+        <div>
+          <div class="section-head">
+            <p class="section-eyebrow">Tentang Perusahaan</p>
+            <h2 id="tentang-heading" class="section-title">Fokus pada solusi digital yang sederhana, cepat, dan andal</h2>
+            <p class="section-desc">
+              CV Homenet Media Solusi adalah badan usaha pengembang perangkat lunak independen di Indonesia yang membangun aplikasi mobile Android dan platform web SaaS untuk kebutuhan sehari-hari.
+            </p>
+          </div>
+
+          <ol class="principles-list">
+            <li class="principle-item">
+              <span class="principle-num tabular-nums">01</span>
+              <div>
+                <h3>Privasi &amp; Keamanan Data</h3>
+                <p>Mengutamakan pemrosesan lokal di perangkat serta transparansi penuh dalam dokumen kebijakan privasi setiap produk.</p>
+              </div>
+            </li>
+            <li class="principle-item">
+              <span class="principle-num tabular-nums">02</span>
+              <div>
+                <h3>Cepat &amp; Bebas Gangguan</h3>
+                <p>Antarmuka bersih tanpa iklan yang tidak relevan, sehingga pengguna dapat langsung fokus pada pembelajaran atau pekerjaan utama.</p>
+              </div>
+            </li>
+            <li class="principle-item">
+              <span class="principle-num tabular-nums">03</span>
+              <div>
+                <h3>Dukungan Berkelanjutan</h3>
+                <p>Pembaruan berkala dan saluran komunikasi email langsung untuk masukan pengguna, laporan bug, serta kebutuhan bisnis.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="entity-card" aria-label="Informasi Legal Badan Usaha">
+          <h3 class="entity-card-title">Identitas Resmi Badan Usaha</h3>
+          <dl class="entity-dl">
+            <div class="entity-row">
+              <dt>Nama Legal Badan Usaha</dt>
+              <dd>CV Homenet Media Solusi</dd>
+            </div>
+            <div class="entity-row">
+              <dt>Bidang Usaha</dt>
+              <dd>Pengembangan Perangkat Lunak &amp; Aplikasi Digital</dd>
+            </div>
+            <div class="entity-row">
+              <dt>Lokasi</dt>
+              <dd>Kota Baubau, Sulawesi Tenggara, Indonesia</dd>
+            </div>
+            <div class="entity-row">
+              <dt>Domain Resmi</dt>
+              <dd><a href="https://homenet-media-solusi.com/">homenet-media-solusi.com</a></dd>
+            </div>
+            <div class="entity-row">
+              <dt>Email Resmi</dt>
+              <dd><a href="mailto:homenet.media.solusi@gmail.com">homenet.media.solusi@gmail.com</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section" aria-labelledby="faq-heading">
+      <div class="container faq-grid">
+        <div class="section-head">
+          <p class="section-eyebrow">Pertanyaan Umum</p>
+          <h2 id="faq-heading" class="section-title">Informasi penting seputar produk &amp; privasi</h2>
+          <p class="section-desc">Jawaban singkat mengenai cara kerja aplikasi, privasi data, serta ruang lingkup layanan kami.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span>Apakah aplikasi buatan CV Homenet Media Solusi mengumpulkan data pribadi pengguna?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Kami mengutamakan arsitektur pemrosesan lokal dan <em>offline-first</em>. Produk seperti IELTS Master, Cerdas Ceria, dan RekapToko memproses data langsung di perangkat atau browser pengguna, dengan kebijakan privasi yang dipublikasikan secara terbuka.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Produk apa saja yang dikembangkan oleh CV Homenet Media Solusi?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Saat ini kami mengembangkan empat produk utama: IELTS Master dan Cerdas Ceria untuk platform Android, serta Watorab dan RekapToko untuk kebutuhan produktivitas bisnis dan seller berbasis web.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Apakah IELTS Master berafiliasi dengan penyelenggara resmi tes IELTS?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Tidak. IELTS Master adalah aplikasi latihan independen dan tidak berafiliasi dengan, disponsori oleh, atau didukung oleh British Council, IDP Education, maupun Cambridge University Press &amp; Assessment.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Apakah RekapToko merupakan layanan konsultasi pajak resmi?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Bukan. RekapToko adalah alat bantu perhitungan dan rekapitulasi transaksi marketplace lokal di browser untuk membantu seller mengaudit profit dan estimasi PPh 22, bukan layanan konsultan pajak.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="section contact-band" aria-labelledby="kontak-heading">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <p class="section-eyebrow">Kontak Resmi</p>
+            <h2 id="kontak-heading">Butuh dukungan produk atau informasi kerja sama?</h2>
+            <p>Hubungi tim CV Homenet Media Solusi langsung melalui email resmi kami untuk pertanyaan teknis, masukan aplikasi, maupun verifikasi badan usaha.</p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="contact-buttons">
+              <a href="mailto:homenet.media.solusi@gmail.com" class="btn btn-on-ink-primary">
+                <span>Kirim Email</span>
+              </a>
+              <button
+                type="button"
+                id="copy-email-btn"
+                class="btn btn-on-ink-secondary"
+                data-email="homenet.media.solusi@gmail.com"
+              >
+                <span>Salin Alamat Email</span>
+              </button>
+            </div>
+            <div id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></div>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <div class="footer-inner">
+      <div class="footer-grid">
         <div>
-          <div class="footer-brand">CV Homenet Media Solusi</div>
-          <div>Pengembangan Aplikasi Mobile &amp; Solusi Perangkat Lunak</div>
+          <p class="footer-brand-name">CV Homenet Media Solusi</p>
+          <p class="footer-summary">Pengembang aplikasi mobile Android dan platform perangkat lunak SaaS asal Kota Baubau, Sulawesi Tenggara, Indonesia.</p>
         </div>
-        <div class="footer-links">
-          <a href="#produk">Produk</a>
-          <a href="#tentang">Tentang</a>
-          <a href="https://iphietokka.github.io/ielts-master-privacy/" target="_blank" rel="noopener noreferrer">Privasi IELTS Master</a>
-          <a href="mailto:homenet.media.solusi@gmail.com">Kontak</a>
+
+        <div>
+          <h3 class="footer-col-title">Produk</h3>
+          <ul class="footer-nav">
+            <li><a href="#produk-ielts-master">IELTS Master</a></li>
+            <li><a href="#produk-cerdas-ceria">Cerdas Ceria</a></li>
+            <li><a href="https://watorab.online" target="_blank" rel="noopener noreferrer">Watorab</a></li>
+            <li><a href="https://rekaptoko.online" target="_blank" rel="noopener noreferrer">RekapToko</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Privasi &amp; Kontak</h3>
+          <ul class="footer-nav">
+            <li><a href="privacy-cerdas-ceria.html">Privasi Cerdas Ceria</a></li>
+            <li><a href="https://iphietokka.github.io/ielts-master-privacy/" target="_blank" rel="noopener noreferrer">Privasi IELTS Master</a></li>
+            <li><a href="mailto:homenet.media.solusi@gmail.com">homenet.media.solusi@gmail.com</a></li>
+          </ul>
         </div>
       </div>
-      <div class="footer-note">
-        &copy; 2026 CV Homenet Media Solusi. Seluruh hak cipta dilindungi.<br>
-        IELTS Master adalah aplikasi latihan independen dan tidak berafiliasi dengan, disponsori oleh, atau didukung oleh British Council, IDP Education, maupun Cambridge University Press &amp; Assessment.
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CV Homenet Media Solusi. Seluruh hak cipta dilindungi.</p>
+        <p>IELTS Master adalah aplikasi latihan independen dan tidak berafiliasi dengan, disponsori oleh, atau didukung oleh British Council, IDP Education, maupun Cambridge University Press &amp; Assessment. RekapToko merupakan alat bantu rekapitulasi mandiri dan bukan layanan konsultasi pajak.</p>
       </div>
     </div>
   </footer>
+
+  <script src="assets/main.js" defer></script>
 </body>
 </html>

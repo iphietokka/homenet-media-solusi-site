@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://homenet-media-solusi.com/sitemap.xml

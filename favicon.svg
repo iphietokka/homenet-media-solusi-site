@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logo CV Homenet Media Solusi">
+  <rect width="64" height="64" rx="14" fill="#0F172A"/>
+  <rect x="3" y="3" width="58" height="58" rx="11" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-opacity="0.45"/>
+  <path d="M15 19h5.5v10.5h9V19H35v26h-5.5V34.5h-9V45H15V19z" fill="#FFFFFF"/>
+  <path d="M39.5 19H49v26h-5.2V26.8L39.5 34V19z" fill="#60A5FA"/>
+  <rect x="39.5" y="39.5" width="5.2" height="5.5" rx="1" fill="#2563EB"/>
+</svg>

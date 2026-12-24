@@ -1,0 +1,22 @@
+{
+  "name": "CV Homenet Media Solusi",
+  "short_name": "Homenet Solusi",
+  "description": "Pengembang aplikasi mobile Android dan platform perangkat lunak SaaS fokus privasi asal Indonesia.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0B1220",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
