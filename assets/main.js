@@ -32,21 +32,31 @@
 
   const filterButtons = Array.from(document.querySelectorAll("[data-filter]"));
   const productCards = Array.from(document.querySelectorAll("[data-category]"));
+  const productGroups = Array.from(document.querySelectorAll("[data-product-group]"));
   const filterStatus = document.getElementById("filter-status");
 
   if (filterButtons.length > 0 && productCards.length > 0) {
-    const applyFilter = (category) => {
+    const applyFilter = (filterKey) => {
       let visibleCount = 0;
 
       productCards.forEach((card) => {
+        const categories = (card.getAttribute("data-category") || "").split(/\s+/);
+        const status = card.getAttribute("data-status") || "";
         const matches =
-          category === "all" || card.getAttribute("data-category") === category;
+          filterKey === "all" ||
+          categories.includes(filterKey) ||
+          status === filterKey;
         card.hidden = !matches;
         if (matches) visibleCount += 1;
       });
 
+      productGroups.forEach((group) => {
+        const hasVisible = Boolean(group.querySelector("[data-category]:not([hidden])"));
+        group.hidden = !hasVisible;
+      });
+
       filterButtons.forEach((btn) => {
-        const active = btn.getAttribute("data-filter") === category;
+        const active = btn.getAttribute("data-filter") === filterKey;
         btn.setAttribute("aria-pressed", String(active));
       });
 
