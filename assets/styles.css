@@ -31,6 +31,10 @@
   --status-dev-soft: #FEF3C7;
   --status-dev-border: #FCD34D;
 
+  --status-danger: #991B1B;
+  --status-danger-soft: #FEF2F2;
+  --status-danger-border: #FECACA;
+
   --focus-ring: #C2410C;
 
   /* Typography — Max 2 Families (Editorial Serif + Clean Humanist Sans) */
@@ -1172,6 +1176,91 @@ a:hover {
   margin-top: 0;
 }
 
+.doc-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-5);
+  margin: 0 0 var(--space-8);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.doc-tabs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: var(--space-2) 0;
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.doc-tabs a:hover {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.doc-tabs a[aria-current="page"] {
+  color: var(--text-primary);
+  border-bottom-color: var(--accent-cta);
+}
+
+.doc-eyebrow {
+  display: inline-block;
+  margin-bottom: var(--space-3);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+}
+
+.doc-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: var(--space-6) 0 var(--space-8);
+}
+
+.doc-feature-card {
+  padding: var(--space-5);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.doc-feature-card h3 {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+.doc-feature-card p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.doc-notice-danger {
+  margin: var(--space-6) 0;
+  padding: var(--space-5) var(--space-6);
+  background-color: var(--status-danger-soft);
+  border: 1px solid var(--status-danger-border);
+  border-left: 3px solid var(--status-danger);
+  border-radius: var(--radius-sm);
+  color: var(--status-danger);
+  font-size: 0.95rem;
+}
+
+.doc-notice-danger strong {
+  color: var(--status-danger);
+}
+
 .doc-footer-inner {
   display: flex;
   flex-wrap: wrap;
@@ -1263,8 +1352,18 @@ a:hover {
   .product-card,
   .entity-panel,
   .doc-meta-card,
-  .doc-summary {
+  .doc-summary,
+  .doc-feature-card,
+  .doc-notice-danger {
     padding: var(--space-5);
+  }
+
+  .doc-feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doc-tabs {
+    gap: 0 var(--space-4);
   }
 
   .doc-page {
