@@ -7,7 +7,7 @@
   <meta name="description" content="Privacy policy for the Shift Paycheck Android app: your log is stored on your phone, with no account, ads, or tracking.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="author" content="Homenet Media Solusi">
-  <meta name="theme-color" content="#3E6E4E">
+  <meta name="theme-color" content="#1C1917">
   <link rel="canonical" href="https://homenet-media-solusi.com/privacy-shift-paycheck.html">
 
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -32,9 +32,12 @@
   <meta name="twitter:description" content="Privacy policy for the Shift Paycheck Android app: your log is stored on your phone, with no account, ads, or tracking.">
   <meta name="twitter:image" content="https://homenet-media-solusi.com/assets/og-image.png">
 
+  <!-- Typography: Newsreader (Display) + Plus Jakarta Sans (Body/UI) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/styles.css">
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -79,252 +82,35 @@
     ]
   }
   </script>
-
-  <style>
-    :root {
-      --canvas: #FFFDF7;
-      --surface: #FFFFFF;
-      --surface-sage: #E6F2EA;
-      --border: #E3DCCB;
-      --sage: #2F5D40;
-      --sage-hover: #244932;
-      --text: #1E293B;
-      --text-secondary: #475569;
-      --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      --radius-md: 12px;
-      --radius-sm: 8px;
-    }
-
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 4.75rem;
-    }
-
-    body {
-      margin: 0;
-      background: var(--canvas);
-      color: var(--text);
-      font-family: var(--font-sans);
-      font-size: 1.03125rem;
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: clip;
-    }
-
-    a {
-      color: var(--sage);
-      text-decoration-thickness: 1.5px;
-      text-underline-offset: 3px;
-    }
-
-    a:hover {
-      color: var(--sage-hover);
-    }
-
-    :focus-visible {
-      outline: 3px solid var(--sage);
-      outline-offset: 2px;
-      border-radius: 4px;
-    }
-
-    .topbar {
-      border-bottom: 1px solid var(--border);
-      background: rgba(255, 253, 247, 0.94);
-      backdrop-filter: blur(8px);
-      position: sticky;
-      top: 0;
-      z-index: 20;
-    }
-
-    .topbar-inner {
-      max-width: 46rem;
-      margin: 0 auto;
-      padding: 0.75rem 1.25rem;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-    }
-
-    .back-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      min-height: 40px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      text-decoration: none;
-    }
-
-    .back-link:hover {
-      text-decoration: underline;
-    }
-
-
-    .page {
-      max-width: 46rem;
-      margin: 0 auto;
-      padding: 2.5rem 1.25rem 4rem;
-    }
-
-    .breadcrumb {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.5rem;
-      margin: 0 0 1.25rem;
-      padding: 0;
-      list-style: none;
-      font-size: 0.85rem;
-      color: var(--text-secondary);
-    }
-
-    .breadcrumb a {
-      text-decoration: none;
-    }
-
-    .breadcrumb a:hover {
-      text-decoration: underline;
-    }
-
-    h1 {
-      margin: 0 0 1rem;
-      font-size: clamp(1.75rem, 3.8vw, 2.25rem);
-      line-height: 1.18;
-      letter-spacing: -0.025em;
-      color: var(--sage);
-    }
-
-    h2 {
-      margin: 2.25rem 0 0.65rem;
-      font-size: 1.25rem;
-      line-height: 1.3;
-      letter-spacing: -0.015em;
-      color: var(--text);
-    }
-
-    p,
-    ul {
-      margin: 0 0 1rem;
-    }
-
-    ul {
-      padding-left: 1.3rem;
-    }
-
-    li {
-      margin-bottom: 0.4rem;
-    }
-
-    code {
-      font-family: var(--font-mono);
-      font-size: 0.88em;
-      padding: 0.1rem 0.35rem;
-      border-radius: 5px;
-      background: rgba(47, 93, 64, 0.08);
-      overflow-wrap: anywhere;
-    }
-
-    .meta-card {
-      margin: 1.25rem 0 1.5rem;
-      padding: 1rem 1.25rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      color: var(--text-secondary);
-      font-size: 0.9375rem;
-      display: grid;
-      gap: 0.35rem;
-    }
-
-    .summary {
-      margin: 2rem 0;
-      padding: 1.5rem 1.5rem 0.75rem;
-      background: var(--surface-sage);
-      border: 1px solid rgba(47, 93, 64, 0.18);
-      border-radius: var(--radius-md);
-    }
-
-    .summary h2 {
-      margin-top: 0;
-      color: var(--sage);
-    }
-
-    .doc-footer {
-      margin-top: 3rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid var(--border);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 0.75rem;
-      font-size: 0.875rem;
-      color: var(--text-secondary);
-    }
-
-    @media (max-width: 560px) {
-      .topbar-inner {
-        padding: 0.6rem 1rem;
-        flex-wrap: nowrap;
-        gap: 0.5rem;
-      }
-
-      .back-link {
-        font-size: 0.84rem;
-        white-space: nowrap;
-      }
-
-      .page {
-        padding: 1.75rem 1rem 3rem;
-      }
-
-      .summary,
-      .meta-card {
-        padding: 1.15rem 1rem;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-    }
-
-    @media print {
-      .topbar {
-        display: none;
-      }
-
-      body {
-        background: #FFFFFF;
-      }
-    }
-  </style>
 </head>
 <body>
-  <div class="topbar">
-    <div class="topbar-inner">
-      <a href="index.html" class="back-link">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="19" y1="12" x2="5" y2="12"/>
-          <polyline points="12 19 5 12 12 5"/>
-        </svg>
-        <span>Homenet Media Solusi</span>
-      </a>
-    </div>
-  </div>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <div class="page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Homenet Media Solusi Home">
+        <svg class="brand-mark" viewBox="0 0 64 64" width="34" height="34" aria-hidden="true">
+          <rect width="64" height="64" rx="10" fill="#1C1917"/>
+          <rect x="3" y="3" width="58" height="58" rx="8" fill="none" stroke="#44403C" stroke-width="1.5"/>
+          <path d="M15 19h5.2v10.5h9.2V19h5.2v26h-5.2V34.5h-9.2V45H15V19z" fill="#F5F5F4"/>
+          <path d="M39.5 19H49v26h-5V27l-4.5 7V19z" fill="#F59E0B"/>
+          <rect x="39.5" y="39.5" width="5" height="5.5" rx="1" fill="#F97316"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Homenet Media Solusi</span>
+          <span class="brand-sub">Software Studio</span>
+        </span>
+      </a>
+
+      <nav class="doc-nav" aria-label="Document navigation">
+        <a href="index.html" class="doc-nav-pill">&larr; Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="doc-page">
     <nav aria-label="Breadcrumb">
-      <ol class="breadcrumb">
+      <ol class="doc-breadcrumb">
         <li><a href="index.html">Home</a></li>
         <li aria-hidden="true">/</li>
         <li aria-current="page">Shift Paycheck Privacy Policy</li>
@@ -333,7 +119,7 @@
 
     <header>
       <h1>Shift Paycheck Privacy Policy</h1>
-      <div class="meta-card">
+      <div class="doc-meta-card">
         <div><strong>Developer:</strong> CV Homenet Media Solusi</div>
         <div><strong>App:</strong> Shift Paycheck for Android (<code>com.homenetmediasolusi.shiftpaycheck</code>)</div>
         <div><strong>Effective date:</strong> <time datetime="2026-12-27">December 27, 2026</time></div>
@@ -341,76 +127,79 @@
       <p>Shift Paycheck lets hourly workers log shifts and tips and compare them with a pay slip. This policy explains what the app stores, what leaves your phone, and what we can see.</p>
     </header>
 
-    <main>
-      <section class="summary" aria-labelledby="summary-heading">
-        <h2 id="summary-heading">Summary</h2>
-        <ul>
-          <li>Your shifts, pay, and tips are stored on your phone. The app never sends them to us.</li>
-          <li>There is no account, and we don't run a server for the app.</li>
-          <li>The app has no ads, analytics tools, or tracking.</li>
-          <li>Google Play handles purchases. We see order details, but not your card number.</li>
-          <li>If Android backup is on, your phone can save the log to your own Google account.</li>
-        </ul>
-      </section>
-
-      <h2>What the app stores on your phone</h2>
+    <section class="doc-summary" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Summary</h2>
       <ul>
-        <li>Jobs: the name you give each job, hourly rates, pay period, time zone, and overtime and differential rules.</li>
-        <li>Shifts: start and end times, breaks, and notes.</li>
-        <li>Tips: amounts, tip-out, and the names of tip-out recipients if you enter them.</li>
-        <li>Paycheck checks: the figures you type from your pay slip and the results.</li>
-        <li>Pro status: which plan you have and when the app last confirmed it with Google Play.</li>
+        <li>Your shifts, pay, and tips are stored on your phone. The app never sends them to us.</li>
+        <li>There is no account, and we don't run a server for the app.</li>
+        <li>The app has no ads, analytics tools, or tracking.</li>
+        <li>Google Play handles purchases. We see order details, but not your card number.</li>
+        <li>If Android backup is on, your phone can save the log to your own Google account.</li>
       </ul>
-      <p>The app uses this information only to show your log, calculate pay, compare it with your slip, create your reports, and turn on Pro. It doesn't ask for your Social Security number, bank account, employer's name, contacts, or location. If you type details like these into a job name or a note, they stay in your log.</p>
+    </section>
 
-      <h2>What can leave your phone</h2>
-      <p><strong>Files you create.</strong> Backups, CSV files, and PDF reports go to the place you choose. These files aren't encrypted. Anyone who can open them can read your pay and tips. If you save one to a cloud service, that service's privacy policy applies.</p>
-      <p><strong>Android backup.</strong> If backup is on for your phone, Android can include your log in the backup of your own Google account, or copy it when you set up a new phone. Google manages this backup. We don't receive it and can't open it. Your Pro status isn't included. You can turn backup off in your phone's settings.</p>
-      <p><strong>Google Play purchases.</strong> The app connects to Google Play to show prices, process a purchase, and check whether you have Pro. Google's payment component in the app can also send Google technical information about how it is working. Your shifts, pay, and tips aren't part of this. Google's privacy policy applies: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+    <h2>What the app stores on your phone</h2>
+    <ul>
+      <li>Jobs: the name you give each job, hourly rates, pay period, time zone, and overtime and differential rules.</li>
+      <li>Shifts: start and end times, breaks, and notes.</li>
+      <li>Tips: amounts, tip-out, and the names of tip-out recipients if you enter them.</li>
+      <li>Paycheck checks: the figures you type from your pay slip and the results.</li>
+      <li>Pro status: which plan you have and when the app last confirmed it with Google Play.</li>
+    </ul>
+    <p>The app uses this information only to show your log, calculate pay, compare it with your slip, create your reports, and turn on Pro. It doesn't ask for your Social Security number, bank account, employer's name, contacts, or location. If you type details like these into a job name or a note, they stay in your log.</p>
 
-      <h2>What we can see</h2>
-      <ul>
-        <li><strong>Orders.</strong> If you buy Pro, Google Play gives us order details, such as the order number, date, product, price, device model, and country. In some cases this includes a postal code. We use them for support, refunds, and accounting. We don't receive your card number.</li>
-        <li><strong>Crash reports.</strong> If you allow your phone to share usage and diagnostics with Google, Google Play can show us technical reports about crashes, such as the device model, Android version, and where in the app the error happened. We use them to fix problems.</li>
-        <li><strong>Email.</strong> If you write to us, we receive your address and your message. We use them only to answer you.</li>
-      </ul>
-      <p>We don't sell your information or share it for advertising. We share it only if the law requires it.</p>
+    <h2>What can leave your phone</h2>
+    <p><strong>Files you create.</strong> Backups, CSV files, and PDF reports go to the place you choose. These files aren't encrypted. Anyone who can open them can read your pay and tips. If you save one to a cloud service, that service's privacy policy applies.</p>
+    <p><strong>Android backup.</strong> If backup is on for your phone, Android can include your log in the backup of your own Google account, or copy it when you set up a new phone. Google manages this backup. We don't receive it and can't open it. Your Pro status isn't included. You can turn backup off in your phone's settings.</p>
+    <p><strong>Google Play purchases.</strong> The app connects to Google Play to show prices, process a purchase, and check whether you have Pro. Google's payment component in the app can also send Google technical information about how it is working. Your shifts, pay, and tips aren't part of this. Google's privacy policy applies: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</p>
 
-      <h2>App permissions</h2>
-      <ul>
-        <li>Internet access and network status: to reach Google Play and know when its answers are current.</li>
-        <li>Google Play billing: to buy and confirm Pro.</li>
-      </ul>
-      <p>The app doesn't ask for access to your location, contacts, camera, or microphone.</p>
+    <h2>What we can see</h2>
+    <ul>
+      <li><strong>Orders.</strong> If you buy Pro, Google Play gives us order details, such as the order number, date, product, price, device model, and country. In some cases this includes a postal code. We use them for support, refunds, and accounting. We don't receive your card number.</li>
+      <li><strong>Crash reports.</strong> If you allow your phone to share usage and diagnostics with Google, Google Play can show us technical reports about crashes, such as the device model, Android version, and where in the app the error happened. We use them to fix problems.</li>
+      <li><strong>Email.</strong> If you write to us, we receive your address and your message. We use them only to answer you.</li>
+    </ul>
+    <p>We don't sell your information or share it for advertising. We share it only if the law requires it.</p>
 
-      <h2>Security</h2>
-      <p>Your log is kept in the app's private storage, which Android closes to other apps. The app doesn't add its own password or encryption to the log, so use a screen lock on your phone. Connections to Google Play are encrypted.</p>
+    <h2>App permissions</h2>
+    <ul>
+      <li>Internet access and network status: to reach Google Play and know when its answers are current.</li>
+      <li>Google Play billing: to buy and confirm Pro.</li>
+    </ul>
+    <p>The app doesn't ask for access to your location, contacts, camera, or microphone.</p>
 
-      <h2>Keeping and deleting your information</h2>
-      <ul>
-        <li>Your log stays on your phone until you delete it. We don't have a copy, so we can't delete or recover it for you.</li>
-        <li>To delete one shift, open it and tap the trash icon. To delete a job with all its shifts, tips, and checks, open <strong>Settings</strong> and use the menu next to the job.</li>
-        <li>To delete everything on the phone, clear the app's storage in Android settings or uninstall the app.</li>
-        <li>Backups in your Google account and files you exported are separate. Delete them where they are saved. If an Android backup exists, reinstalling the app can bring your log back.</li>
-        <li>Uninstalling the app doesn't cancel a subscription. Cancel it in Google Play.</li>
-        <li>You can ask us to delete your emails. We keep order records for as long as accounting and tax rules require.</li>
-      </ul>
+    <h2>Security</h2>
+    <p>Your log is kept in the app's private storage, which Android closes to other apps. The app doesn't add its own password or encryption to the log, so use a screen lock on your phone. Connections to Google Play are encrypted.</p>
 
-      <h2>Children</h2>
-      <p>The app is made for working adults. It isn't directed to children under 13.</p>
+    <h2>Keeping and deleting your information</h2>
+    <ul>
+      <li>Your log stays on your phone until you delete it. We don't have a copy, so we can't delete or recover it for you.</li>
+      <li>To delete one shift, open it and tap the trash icon. To delete a job with all its shifts, tips, and checks, open <strong>Settings</strong> and use the menu next to the job.</li>
+      <li>To delete everything on the phone, clear the app's storage in Android settings or uninstall the app.</li>
+      <li>Backups in your Google account and files you exported are separate. Delete them where they are saved. If an Android backup exists, reinstalling the app can bring your log back.</li>
+      <li>Uninstalling the app doesn't cancel a subscription. Cancel it in Google Play.</li>
+      <li>You can ask us to delete your emails. We keep order records for as long as accounting and tax rules require.</li>
+    </ul>
 
-      <h2>Changes to this policy</h2>
-      <p>If this policy changes, we'll update this page and its effective date. If a new version of the app handles information differently, we'll update the policy before we release that version.</p>
+    <h2>Children</h2>
+    <p>The app is made for working adults. It isn't directed to children under 13.</p>
 
-      <h2>Contact</h2>
-      <p>CV Homenet Media Solusi, Southeast Sulawesi, Indonesia</p>
-      <p>Email: <a href="mailto:homenet.media.solusi@gmail.com">homenet.media.solusi@gmail.com</a></p>
-    </main>
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, we'll update this page and its effective date. If a new version of the app handles information differently, we'll update the policy before we release that version.</p>
 
-    <footer class="doc-footer">
+    <h2>Contact</h2>
+    <p>CV Homenet Media Solusi, Southeast Sulawesi, Indonesia</p>
+    <p>Email: <a href="mailto:homenet.media.solusi@gmail.com">homenet.media.solusi@gmail.com</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container doc-footer-inner">
       <span>&copy; 2026 CV Homenet Media Solusi. All rights reserved.</span>
-      <a href="index.html">Back to the home page</a>
-    </footer>
-  </div>
+      <div class="doc-footer-links">
+        <a href="index.html">Back to the home page</a>
+        <a href="mailto:homenet.media.solusi@gmail.com">homenet.media.solusi@gmail.com</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
