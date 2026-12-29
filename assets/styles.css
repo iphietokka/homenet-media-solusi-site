@@ -1246,6 +1246,62 @@ a:hover {
   font-size: 0.92rem;
 }
 
+.doc-feature-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.doc-notice {
+  margin: var(--space-6) 0;
+  padding: var(--space-5) var(--space-6);
+  background-color: var(--status-dev-soft);
+  border: 1px solid var(--status-dev-border);
+  border-left: 3px solid var(--status-dev);
+  border-radius: var(--radius-sm);
+  color: var(--status-dev);
+  font-size: 0.95rem;
+}
+
+.doc-notice strong {
+  color: var(--status-dev);
+}
+
+.doc-table-wrap {
+  margin: var(--space-5) 0 var(--space-6);
+  overflow-x: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface);
+}
+
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  text-align: left;
+}
+
+.doc-table th,
+.doc-table td {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: top;
+}
+
+.doc-table th {
+  background-color: var(--bg-stone);
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 0.84rem;
+}
+
+.doc-table td {
+  color: var(--text-secondary);
+}
+
+.doc-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
 .doc-notice-danger {
   margin: var(--space-6) 0;
   padding: var(--space-5) var(--space-6);
@@ -1354,6 +1410,7 @@ a:hover {
   .doc-meta-card,
   .doc-summary,
   .doc-feature-card,
+  .doc-notice,
   .doc-notice-danger {
     padding: var(--space-5);
   }
