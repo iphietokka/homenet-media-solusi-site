@@ -684,6 +684,14 @@ a:hover {
   color: var(--accent-hover);
 }
 
+.play-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: -2px;
+}
+
 .product-status-note {
   display: inline-flex;
   align-items: center;
