@@ -1265,6 +1265,25 @@ a:hover {
   color: var(--status-dev);
 }
 
+.doc-notice-success {
+  margin: 0 0 var(--space-6);
+  padding: var(--space-5) var(--space-6);
+  background-color: var(--status-active-soft);
+  border: 1px solid var(--status-active-border);
+  border-left: 3px solid var(--status-active);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.doc-notice-success strong {
+  color: var(--status-active);
+}
+
+.doc-notice-success[hidden] {
+  display: none;
+}
+
 .doc-table-wrap {
   margin: var(--space-5) 0 var(--space-6);
   overflow-x: auto;
@@ -1411,6 +1430,7 @@ a:hover {
   .doc-summary,
   .doc-feature-card,
   .doc-notice,
+  .doc-notice-success,
   .doc-notice-danger {
     padding: var(--space-5);
   }

@@ -122,6 +122,9 @@
     </nav>
 
     <header>
+      <div id="verified-banner" class="doc-notice-success" role="status" aria-live="polite" hidden>
+        <strong>Email Confirmed!</strong> Your VelvetChart Cloud account is verified. You can now return to the <strong>VelvetChart</strong> app on your phone and tap <strong>Sign In</strong>.
+      </div>
       <span class="doc-eyebrow">Solo Hybrid Lash &amp; PMU Studio Organizer</span>
       <h1>Visual client charting, pigment lot tracking &amp; digital waivers &mdash; offline-first.</h1>
       <p>
@@ -199,5 +202,14 @@
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var q = window.location.search + window.location.hash;
+      if (q.indexOf('verified=1') !== -1 || q.indexOf('type=signup') !== -1 || q.indexOf('access_token=') !== -1) {
+        var el = document.getElementById('verified-banner');
+        if (el) el.hidden = false;
+      }
+    })();
+  </script>
 </body>
 </html>
