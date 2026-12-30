@@ -924,7 +924,7 @@ a:hover {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr) minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr);
   gap: var(--space-8);
   padding-bottom: var(--space-8);
   border-bottom: 1px solid var(--bg-charcoal-border);
