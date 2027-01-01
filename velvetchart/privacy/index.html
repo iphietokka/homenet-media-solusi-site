@@ -51,7 +51,7 @@
         "name": "Privacy Policy — VelvetChart",
         "description": "Privacy Policy for VelvetChart by Homenet Media Solusi.",
         "inLanguage": "en",
-        "dateModified": "2026-12-30",
+        "dateModified": "2027-01-02",
         "isPartOf": {
           "@id": "https://homenet-media-solusi.com/#website"
         },
@@ -137,7 +137,7 @@
       <div class="doc-meta-card">
         <div><strong>Publisher:</strong> Homenet Media Solusi</div>
         <div><strong>App:</strong> VelvetChart (<code>com.homenetmediasolusi.velvetchart</code>)</div>
-        <div><strong>Effective Date:</strong> <time datetime="2026-12-30">December 30, 2026</time></div>
+        <div><strong>Effective Date:</strong> <time datetime="2027-01-02">January 2, 2027</time></div>
       </div>
       <p>
         This Privacy Policy explains how <strong>Homenet Media Solusi</strong> ("we", "us") handles data
@@ -145,7 +145,7 @@
       </p>
     </header>
 
-    <h2>1. Offline-First Architecture &amp; Zero Unsolicited Data Collection</h2>
+    <h2>1. Offline-First Architecture</h2>
     <p>
       VelvetChart works offline by default. When used without Cloud Backup, all client profiles, lash maps,
       PMU pigment formulas, signed waiver PDFs, and private studio photos remain stored exclusively inside
@@ -158,7 +158,7 @@
       <li><strong>Homenet Media Solusi (VelvetChart) = Data Processor:</strong> When you enable optional Pro Cloud Backup, we process and store your studio records solely on your behalf under strict Row Level Security (RLS) isolation.</li>
     </ul>
 
-    <h2>3. Data Collected When Optional Cloud Sync or Subscriptions Are Used</h2>
+    <h2>3. Data We Process Online</h2>
     <div class="doc-table-wrap">
       <table class="doc-table">
         <thead>
@@ -175,8 +175,13 @@
             <td>No advertising or data brokers</td>
           </tr>
           <tr>
-            <td>Client Charts, Signed Waiver PDFs &amp; Vault Photos</td>
-            <td>Encrypted cloud backup &amp; cross-device sync (private bucket, short-lived signed URLs, EXIF GPS stripped)</td>
+            <td>Client Contact Details, Birth Dates, Charts, Notes, Signed Waiver PDFs &amp; Vault Photos</td>
+            <td>Cloud backup &amp; cross-device sync (private bucket, short-lived signed URLs, EXIF GPS stripped)</td>
+            <td>Stored via Supabase infrastructure only</td>
+          </tr>
+          <tr>
+            <td>Client Health Answers: allergies, patch test reactions, and waiver answers such as pregnancy, medication or skin conditions</td>
+            <td>Cosmetic suitability record kept by the studio, included in cloud backup</td>
             <td>Stored via Supabase infrastructure only</td>
           </tr>
           <tr>
@@ -188,6 +193,27 @@
       </table>
     </div>
     <p>
+      <strong>Without an account:</strong> When the app is online, RevenueCat receives a random app ID, basic device
+      details and your subscription status, so the app can check for an active subscription. No client records are
+      included.
+    </p>
+    <p>
+      <strong>Health information:</strong> Health answers are sensitive data under GDPR and similar laws. The studio
+      must have the client's explicit consent before recording them.
+    </p>
+    <p>
+      <strong>Encryption:</strong> Cloud data is encrypted in transit and at rest by our hosting provider. It is not
+      end-to-end encrypted: authorised administrators could technically access it for support or legal reasons.
+    </p>
+    <p>
+      <strong>Service providers (sub-processors):</strong> Supabase (database, file storage, sign-in), RevenueCat
+      (subscription status) and Google (payments through Google Play, and delivery of account emails such as
+      confirmations and password codes).
+    </p>
+    <p>
+      <strong>Storage location:</strong> Supabase stores cloud data in the European Union (Ireland).
+    </p>
+    <p>
       <strong>Zero Ads &amp; Zero Advertising ID:</strong> VelvetChart displays no third-party ads and strips
       Android Advertising ID permissions. We never store copies of client government photo IDs (only a studio-checked boolean attestation).
     </p>
@@ -195,14 +221,15 @@
     <h2>4. Permissions Explained</h2>
     <ul>
       <li><strong>Camera:</strong> Used solely when you tap "Camera" to capture private Before, Pre-Draw, Fresh, or Healed studio photos.</li>
-      <li><strong>Biometric / Device Lock:</strong> Used locally to unlock PIN-protected Kiosk Waiver Mode. Biometric data never leaves your device.</li>
+      <li><strong>Biometric / Device Lock:</strong> Used locally to unlock Kiosk Waiver Mode and the optional app lock. Biometric data never leaves your device.</li>
       <li><strong>Photo Picker:</strong> Uses Android&rsquo;s privacy-preserving System Photo Picker &mdash; we do not request broad gallery permissions (<code>READ_MEDIA_IMAGES</code>).</li>
     </ul>
 
     <h2>5. Data Retention, Portability &amp; Deletion</h2>
     <ul>
-      <li><strong>Single-Client Erasure &amp; Export:</strong> Export or permanently erase any individual client record (including photos and waiver PDFs) directly from the Client Detail menu.</li>
-      <li><strong>Full Account &amp; Cloud Deletion:</strong> Delete your account and all cloud/local data anytime in-app under <em>Studio &amp; Settings &rarr; Delete Account &amp; All Studio Data</em> or via our <a href="../delete-account/">Account Deletion Request page</a>.</li>
+      <li><strong>Retention:</strong> Cloud records are kept until the studio erases them or deletes its account, also after a Pro subscription ends.</li>
+      <li><strong>Single-Client Erasure &amp; Export:</strong> Export or permanently erase any individual client record (including photos and waiver PDFs) directly from the Client Detail menu. With Cloud Backup, the cloud copy is erased at the next sync, and other devices of the studio erase theirs when they next sync. Only an empty marker without personal details remains, so the record cannot come back.</li>
+      <li><strong>Full Account &amp; Cloud Deletion:</strong> Delete your account and all cloud/local data anytime in-app under <em>Studio &amp; Settings &rarr; Delete Account &amp; All Studio Data</em> or via our <a href="../delete-account/">Account Deletion Request page</a>. This does not cancel a Google Play subscription, which must be cancelled in Google Play.</li>
     </ul>
 
     <h2>6. Contact</h2>
